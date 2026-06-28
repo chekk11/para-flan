@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carta para el amor de mi vida</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:Poppins,sans-serif;
+background:linear-gradient(135deg,#ff7a00,#ffb300,#fff200);
+overflow:hidden;
+}
+
+body::before{
+content:"❤ ❤ ❤ ❤ ❤ ❤ ❤";
+position:absolute;
+font-size:40px;
+color:rgba(255,255,255,.15);
+transform:rotate(-25deg);
+width:200%;
+text-align:center;
+}
+
+.card{
+position:relative;
+background:#fffaf0;
+padding:60px;
+border-radius:25px;
+text-align:center;
+width:90%;
+max-width:700px;
+box-shadow:0 15px 40px rgba(0,0,0,.25);
+animation:fade .9s;
+}
+
+h1{
+font-family:'Dancing Script',cursive;
+font-size:55px;
+color:#f97316;
+margin-bottom:25px;
+}
+
+p{
+font-size:18px;
+color:#555;
+margin-bottom:35px;
+}
+
+button{
+padding:18px 40px;
+border:none;
+border-radius:50px;
+background:linear-gradient(45deg,#ff7a00,#ffd000);
+color:white;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+box-shadow:0 10px 25px rgba(255,140,0,.4);
+}
+
+button:hover{
+transform:scale(1.08);
+box-shadow:0 15px 30px rgba(255,140,0,.5);
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>Carta para el amor de mi vida 🧡</h1>
+
+<p>
+Hay algo que quiero decirte desde el corazón...
+</p>
+
+<button onclick="location.href='carta.html'">
+Leer carta del cachorro 🐶
+</button>
+
+</div>
+
+</body>
+</html>
